@@ -1,0 +1,10 @@
+Base de datos
+
+Una base de datos es un sistema que permite almacenar, organizar y recuperar información de forma eficiente.
+
+Los sistemas de gestión de bases de datos (DBMS) permiten a los usuarios interactuar con la base de datos
+mediante consultas.
+
+El lenguaje SQL se utiliza para crear, modificar y consultar datos almacenados en una base de datos.
+
+Algunos ejemplos de DBMS son MySQL, PostgreSQL y Oracle.

@@ -1,0 +1,10 @@
+Arquitectura de software
+
+La arquitectura de software define la estructura de un sistema y cómo interactúan sus componentes. 
+Es fundamental para garantizar escalabilidad, mantenibilidad y rendimiento.
+
+Uno de los modelos más utilizados es el modelo cliente-servidor, donde un cliente realiza solicitudes
+y un servidor responde proporcionando servicios o recursos.
+
+Los patrones de diseño son soluciones reutilizables para problemas comunes en el desarrollo de software.
+Ejemplos de patrones incluyen Singleton, Factory y Observer.

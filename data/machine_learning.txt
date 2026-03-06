@@ -1,0 +1,12 @@
+Machine Learning
+
+El Machine Learning es una rama de la inteligencia artificial que permite a los sistemas aprender
+a partir de datos sin ser programados explícitamente.
+
+Existen tres tipos principales de aprendizaje automático:
+- Aprendizaje supervisado
+- Aprendizaje no supervisado
+- Aprendizaje por refuerzo
+
+Los modelos de Machine Learning se utilizan en aplicaciones como reconocimiento de imágenes,
+recomendaciones de productos y predicción de precios.
