@@ -41,7 +41,7 @@ Invoca al agente para procesar un documento usando las tools MCP.
 - **Body (JSON):**
   ```json
   {
-    "filename": "prueba.txt",
+    "filename": "arquitectura.txt",
     "mode": "summary"
   }
   ```
